@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GGLINK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="header_footer.css">
+   <link rel="stylesheet" href="styles/auth.css">
+</head>
+<body>
+<header>
+    <div class="container">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.svg" alt="GGLINK Logo">
+            </a>
+            <nav class="nav-menu">
+                <a href="brows.html">Найти тиммейта</a>
+                <a href="games.html">Библиотека игр</a>
+                <a href="tournament.html">Турниры</a>
+                <a href="clans.html">Кланы</a>
+            </nav>
+            <div class="header-actions">
+                <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
+                    <i class="fas fa-comment-dots"></i>
+                </a>
+                <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
+                <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
+                <span id="auth-buttons">
+                    <a href="auth.html" style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
+                    <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
+                </span>
+                <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
+                    <i class="fas fa-bars" id="burger-icon"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+    <a href="brows.html">Найти тиммейта</a>
+    <a href="games.html">Библиотека игр</a>
+    <a href="tournament.html">Турниры</a>
+    <a href="clans.html">Кланы</a>
+    <a href="message.html">Сообщения</a>
+    <div class="mobile-auth" id="mobile-auth">
+        <a href="auth.html">Войти</a>
+        <a href="auth.html" class="btn btn-blue">Регистрация</a>
+    </div>
+</div>
+    <div class="auth-wrap">
+        <div class="auth-card" data-aos="reveal">
+            <div id="login-form">
+                <div class="auth-header">
+                    <h1>Добро пожаловать</h1>
+                    <p>Введите данные для доступа к платформе</p>
+                </div>
+                <div class="alert-box" id="login-alert">Ошибка авторизации</div>
+                <div class="input-group">
+                    <label>Электронная почта</label>
+                    <input type="email" id="l-email" class="input-box" placeholder="...">
+                </div>
+                <div class="input-group">
+                    <label>Пароль</label>
+                    <input type="password" id="l-pass" class="input-box" placeholder="...">
+                </div>
+                <button class="btn-primary" onclick="handleLogin()">Войти в систему</button>
+                <div style="margin: 20px 0; display: flex; align-items: center; gap: 10px;">
+                    <div style="flex:1; height:1px; background: var(--border);"></div>
+                    <span style="font-size: 10px; color: var(--gray);">ИЛИ</span>
+                    <div style="flex:1; height:1px; background: var(--border);"></div>
+                </div>
+                <a href="/auth/steam" style="text-decoration: none;">
+                    <button class="btn-primary" style="background: #171a21; border: 1px solid #2a475e; display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 0;">
+                        <i class="fab fa-steam" style="font-size: 20px;"></i>
+                        Войти через STEAM
+                    </button>
+                </a>
+                <a href="/auth/discord" style="text-decoration: none;">
+                    <button class="btn-primary" style="background: #5865F2; border: 1px solid #4752C4; display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 10px;">
+                        <i class="fab fa-discord" style="font-size: 20px;"></i>
+                        Войти через DISCORD
+                    </button>
+                </a>
+                <div class="toggle-text">
+                    Нет аккаунта? <span onclick="showForm('reg')">Создать профиль</span>
+                </div>
+            </div>
+            <div id="register-form">
+                <div class="auth-header">
+                    <h1>Присоедениться к <span> GGLINK</span></h1>
+                    <p>Создайте свой игровой идентификатор</p>
+                </div>
+                <div class="alert-box" id="reg-alert">Ошибка регистрации</div>
+                <div class="alert-success" id="reg-success">Профиль создан! Перенаправление...</div>
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label>Никнейм</label>
+                        <input type="text" id="r-user" class="input-box" placeholder="...">
+                    </div>
+                    <div class="input-group">
+                        <label>Discord Tag</label>
+                        <input type="text" id="r-discord" class="input-box" placeholder="...">
+                    </div>
+                    <div class="input-group full-width">
+                        <label>Электронная почта</label>
+                        <input type="email" id="r-email" class="input-box" placeholder="...">
+                    </div>
+                    <div class="input-group full-width">
+                        <label>Пароль</label>
+                        <input type="password" id="r-pass" class="input-box" placeholder="...">
+                    </div>
+                </div>
+                <button class="btn-primary" onclick="handleRegister()">Зарегистрироваться</button>
+                <div class="toggle-text">
+                    Уже есть аккаунт? <span onclick="showForm('login')">Авторизоваться</span>
+                </div>
+            </div>
+        </div>
+    </div>
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col" style="grid-column: span 2;">
+                <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
+                    <rect x="0" y="5" width="5" height="30" fill="#0066ff"/>
+                    <text x="15" y="28" fill="white" style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
+                </svg>
+                <p style="color: #444; font-size: 14px; max-width: 300px;">Профессиональный инструмент для геймеров, созданный геймерами. Найди свою команду за секунды.</p>
+            </div>
+            <div class="footer-col"><h4>Продукт</h4><ul><li><a href="brows.html">Игроки</a></li><li><a href="clans.html">Команды</a></li><li><a href="tournament.html">Турниры</a></li><li><a href="#">Premium</a></li></ul></div>
+            <div class="footer-col"><h4>Ресурсы</h4><ul><li><a href="#">Блог</a></li><li><a href="#">FAQ</a></li><li><a href="#">Поддержка</a></li><li><a href="#">Правила</a></li></ul></div>
+        </div>
+    </div>
+</footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('burger-icon');
+            menu.classList.toggle('active');
+            icon.className = menu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
+        }
+        function checkAuth() {
+            try {
+                const user = JSON.parse(localStorage.getItem('currentUser'));
+                if (!user || !user.username) return;
+                const authBtns = document.getElementById('auth-buttons');
+                const profileIcon = document.getElementById('header-profile-icon');
+                const adminLink = document.getElementById('admin-link');
+                const mobileAuth = document.getElementById('mobile-auth');
+                if (authBtns) authBtns.style.display = 'none';
+                if (mobileAuth) mobileAuth.style.display = 'none';
+                if (profileIcon) {
+                    profileIcon.style.display = 'flex';
+                    profileIcon.innerText = user.username[0].toUpperCase();
+                }
+                if (user.isAdmin && adminLink) {
+                    adminLink.style.display = 'inline-block';
+                }
+                window.location.href = 'index.html';
+            } catch(e) {}
+        }
+        checkAuth();
+        function checkMsgAuth(e) {
+            try {
+                const user = JSON.parse(localStorage.getItem('currentUser'));
+                if (!user || !user.username) {
+                    if (e) e.preventDefault();
+                    alert('Для доступа к сообщениям необходимо авторизоваться.');
+                    window.location.href = 'auth.html';
+                    return false;
+                }
+                return true;
+            } catch(e) { return false; }
+        }
+        function showForm(mode) {
+            const login = document.getElementById('login-form');
+            const reg = document.getElementById('register-form');
+            document.querySelectorAll('.alert-box, .alert-success').forEach(el => el.style.display = 'none');
+            if (mode === 'reg') { login.style.display = 'none'; reg.style.display = 'block'; }
+            else { reg.style.display = 'none'; login.style.display = 'block'; }
+        }
+        async function handleLogin() {
+            const email = document.getElementById('l-email').value;
+            const password = document.getElementById('l-pass').value;
+            if (!email || !password) { showAlert('login-alert', 'Заполните все поля'); return; }
+            try {
+                const res = await fetch('/api/login', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ email, password })
+                });
+                const data = await res.json();
+                if (data.success) {
+                    localStorage.setItem('currentUser', JSON.stringify({
+                        username: data.username,
+                        email: data.email,
+                        id: data.id,
+                        avatar: data.avatar || null,
+                        isAdmin: data.isAdmin || false
+                    }));
+                    window.location.href = 'index.html';
+                } else {
+                    showAlert('login-alert', data.error || 'Неверный email или пароль');
+                }
+            } catch (e) {
+                showAlert('login-alert', 'Ошибка соединения с сервером');
+            }
+        }
+        async function handleRegister() {
+            const payload = {
+                username: document.getElementById('r-user').value,
+                email: document.getElementById('r-email').value,
+                discord_tag: document.getElementById('r-discord').value,
+                password: document.getElementById('r-pass').value
+            };
+            if (!payload.username || !payload.email || !payload.password) { showAlert('reg-alert', 'Заполните обязательные поля'); return; }
+            try {
+                const res = await fetch('/api/register', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify(payload)
+                });
+                const data = await res.json();
+                if (data.success) {
+                    const successEl = document.getElementById('reg-success');
+                    successEl.style.display = 'block';
+                    localStorage.setItem('currentUser', JSON.stringify({
+                        username: payload.username,
+                        email: payload.email,
+                        id: data.id,
+                        isAdmin: false
+                    }));
+                    setTimeout(() => { window.location.href = 'index.html'; }, 1500);
+                } else {
+                    showAlert('reg-alert', data.error || 'Ошибка при регистрации');
+                }
+            } catch (e) {
+                showAlert('reg-alert', 'Ошибка соединения с сервером');
+            }
+        }
+        function showAlert(id, text) {
+            const el = document.getElementById(id);
+            el.innerText = text;
+            el.style.display = 'block';
+        }
+    </script>
+</body>
+</html>

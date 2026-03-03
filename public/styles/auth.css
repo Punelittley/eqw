@@ -1,0 +1,230 @@
+:root {
+    --bg: #000000;
+    --surface: #0a0a0a;
+    --border: #151515;
+    --accent: #0066ff;
+    --white: #ffffff;
+    --gray: #666666;
+    --danger: #ff3333;
+    --font-head: 'Space Grotesk', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg);
+    color: var(--white);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+[data-aos="reveal"] {
+    opacity: 0;
+    filter: blur(20px);
+    transform: scale(1);
+    transition: opacity 1.2s ease, filter 1s ease;
+}
+
+[data-aos="reveal"].aos-animate {
+    opacity: 1;
+    filter: blur(0);
+}
+
+.auth-wrap {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.auth-card {
+    width: 500px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 60px;
+    transition: 0.3s ease;
+}
+
+.auth-card:hover {
+    border-color: #222;
+}
+
+.auth-header h1 {
+    font-family: var(--font-head);
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.auth-header h1 span {
+    color: var(--accent);
+}
+
+.auth-header p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 16px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    font-family: var(--font-head);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+.btn-primary:hover {
+    filter: brightness(1.2);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: var(--gray);
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.input-box {
+    width: 100%;
+    background: #000;
+    border: 1px solid var(--border);
+    color: var(--white);
+    padding: 14px 16px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-box:focus {
+    border-color: var(--accent);
+    background: #050505;
+}
+
+.toggle-text {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+    color: var(--gray);
+}
+
+.toggle-text span {
+    color: var(--white);
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.toggle-text span:hover {
+    color: var(--accent);
+}
+
+.alert-box {
+    background: rgba(255, 51, 51, 0.05);
+    border: 1px solid var(--danger);
+    color: var(--danger);
+    padding: 12px;
+    font-size: 11px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    display: none;
+}
+
+.alert-success {
+    background: rgba(0, 255, 136, 0.05);
+    border: 1px solid #00ff88;
+    color: #00ff88;
+    padding: 12px;
+    font-size: 11px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    display: none;
+}
+
+#register-form {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .auth-wrap {
+        padding: 40px 16px;
+    }
+
+    .auth-card {
+        width: 100%;
+        max-width: 500px;
+        padding: 35px 25px;
+    }
+
+    .auth-header h1 {
+        font-size: 22px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 440px) {
+    .auth-card {
+        padding: 25px 18px;
+    }
+
+    .auth-header h1 {
+        font-size: 20px;
+    }
+
+    .input-box {
+        padding: 12px 14px;
+        font-size: 13px;
+    }
+
+    .btn-primary {
+        padding: 14px;
+        font-size: 12px;
+    }
+}
