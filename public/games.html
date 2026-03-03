@@ -1,57 +1,63 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GGLINK</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@500;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="header_footer.css">
-<link rel="stylesheet" href="styles/games.css">
+    <link rel="stylesheet" href="styles/games.css">
 </head>
+
 <body>
-<header>
-    <div class="container">
-        <div class="nav-inner">
-            <a href="index.html" class="logo">
-                <img src="assets/logo.svg" alt="GGLINK Logo">
-            </a>
-            <nav class="nav-menu">
-                <a href="brows.html">Найти тиммейта</a>
-                <a href="games.html">Библиотека игр</a>
-                <a href="tournament.html">Турниры</a>
-                <a href="clans.html">Кланы</a>
-            </nav>
-            <div class="header-actions">
-                <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
-                    <i class="fas fa-comment-dots"></i>
+    <header>
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.svg" alt="GGLINK Logo">
                 </a>
-                <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-                <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
-                <span id="auth-buttons">
-                    <a href="auth.html" style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
-                    <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
-                </span>
-                <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
-                    <i class="fas fa-bars" id="burger-icon"></i>
-                </button>
+                <nav class="nav-menu">
+                    <a href="brows.html">Найти тиммейта</a>
+                    <a href="games.html">Библиотека игр</a>
+                    <a href="tournament.html">Турниры</a>
+                    <a href="clans.html">Кланы</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
+                        <i class="fas fa-comment-dots"></i>
+                    </a>
+                    <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
+                    <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
+                    <span id="auth-buttons">
+                        <a href="auth.html"
+                            style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
+                        <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
+                    </span>
+                    <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
+                        <i class="fas fa-bars" id="burger-icon"></i>
+                    </button>
+                </div>
             </div>
         </div>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="brows.html">Найти тиммейта</a>
+        <a href="games.html">Библиотека игр</a>
+        <a href="tournament.html">Турниры</a>
+        <a href="clans.html">Кланы</a>
+        <a href="message.html">Сообщения</a>
+        <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i>
+            Админ</a>
+        <div class="mobile-auth" id="mobile-auth">
+            <a href="auth.html">Войти</a>
+            <a href="auth.html" class="btn btn-blue">Регистрация</a>
+        </div>
     </div>
-</header>
-<div class="mobile-menu" id="mobile-menu">
-    <a href="brows.html">Найти тиммейта</a>
-    <a href="games.html">Библиотека игр</a>
-    <a href="tournament.html">Турниры</a>
-    <a href="clans.html">Кланы</a>
-    <a href="message.html">Сообщения</a>
-    <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-    <div class="mobile-auth" id="mobile-auth">
-        <a href="auth.html">Войти</a>
-        <a href="auth.html" class="btn btn-blue">Регистрация</a>
-    </div>
-</div>
     <main>
         <section class="container">
             <div class="spotlight" data-aos="reveal">
@@ -60,15 +66,19 @@
                     <div class="spotlight-content">
                         <span class="tag-active">Hot Discipline</span>
                         <h1>Counter <br> Strike 2</h1>
-                        <p style="color: var(--gray); margin: 30px 0; max-width: 400px;">Самая активная дисциплина за последние 24 часа. Более 3,000 специалистов в поиске команды.</p>
-                        <a href="brows.html?game=CS2" class="btn-m btn-m-blue" style="display: inline-block;">Открыть лобби</a>
+                        <p style="color: var(--gray); margin: 30px 0; max-width: 400px;">Самая активная дисциплина за
+                            последние 24 часа. Более 3,000 специалистов в поиске команды.</p>
+                        <a href="brows.html?game=CS2" class="btn-m btn-m-blue" style="display: inline-block;">Открыть
+                            лобби</a>
                     </div>
                 </div>
                 <div style="background: #050505; border: 1px solid var(--border); padding: 50px;">
-                    <h4 style="font-family: var(--font-head); text-transform: uppercase; margin-bottom: 30px;">Live Feed</h4>
+                    <h4 style="font-family: var(--font-head); text-transform: uppercase; margin-bottom: 30px;">Live Feed
+                    </h4>
                     <div style="display: flex; flex-direction: column; gap: 20px;">
                         <div style="font-size: 13px; color: #444; border-bottom: 1px solid #111; padding-bottom: 15px;">
-                            <span style="color: var(--accent);">[SYSTEM]</span> Новый турнир по Valorant добавлен в базу.
+                            <span style="color: var(--accent);">[SYSTEM]</span> Новый турнир по Valorant добавлен в
+                            базу.
                         </div>
                         <div style="font-size: 13px; color: #444; border-bottom: 1px solid #111; padding-bottom: 15px;">
                             <span style="color: var(--accent);">[SYNC]</span> Обновлены API-ключи для Faceit ELO.
@@ -88,20 +98,20 @@
                 <div class="stat-item"><span class="val">99.8%</span><span class="lab">Работоспособность</span></div>
             </div>
         </section>
-<section class="container">
-    <div class="grid-header" data-aos="reveal">
-        <h2>Все дисциплины</h2>
-        <div class="filters-wrap">
-            <input type="text" id="game-search" class="filter-input" placeholder="Поиск игры">
-            <select id="sort-filter" class="filter-select">
-                <option value="popularity">По популярности</option>
-                <option value="alphabet">А-Я (A-Z)</option>
-                <option value="genre">По жанру</option>
-            </select>
-        </div>
-    </div>
-    <div class="games-grid" id="games-container"></div>
-</section>
+        <section class="container">
+            <div class="grid-header" data-aos="reveal">
+                <h2>Все дисциплины</h2>
+                <div class="filters-wrap">
+                    <input type="text" id="game-search" class="filter-input" placeholder="Поиск игры">
+                    <select id="sort-filter" class="filter-select">
+                        <option value="popularity">По популярности</option>
+                        <option value="alphabet">А-Я (A-Z)</option>
+                        <option value="genre">По жанру</option>
+                    </select>
+                </div>
+            </div>
+            <div class="games-grid" id="games-container"></div>
+        </section>
     </main>
     <div class="modal-overlay" id="gameModal">
         <div class="modal-content" data-aos="reveal">
@@ -109,16 +119,21 @@
             <div class="modal-left" id="m-img-wrap"></div>
             <div class="modal-right">
                 <div class="m-header">
-                    <span id="m-genre" style="color: var(--accent); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">FPS</span>
+                    <span id="m-genre"
+                        style="color: var(--accent); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">FPS</span>
                     <h2 id="m-title">VALORANT</h2>
                 </div>
                 <div class="m-grid-info">
-                    <div class="m-info-box"><span class="label">Активных анкет</span><span class="value" id="m-players">1,240</span></div>
-                    <div class="m-info-box"><span class="label">Уровень синхронизации</span><span class="value" style="color: #00ff88;">FULL API</span></div>
+                    <div class="m-info-box"><span class="label">Активных анкет</span><span class="value"
+                            id="m-players">1,240</span></div>
+                    <div class="m-info-box"><span class="label">Уровень синхронизации</span><span class="value"
+                            style="color: #00ff88;">FULL API</span></div>
                 </div>
                 <div class="m-desc" id="m-desc">Описание подгружается из базы данных протокола...</div>
                 <div style="margin-bottom: 40px;">
-                    <span class="label" style="font-size: 10px; color: var(--gray); text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 15px;">Востребованные роли</span>
+                    <span class="label"
+                        style="font-size: 10px; color: var(--gray); text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 15px;">Востребованные
+                        роли</span>
                     <div class="role-tags" id="m-roles"></div>
                 </div>
                 <div class="m-footer-btns">
@@ -128,69 +143,86 @@
             </div>
         </div>
     </div>
-<footer>
-    <div class="container">
-        <div class="footer-grid">
-            <div class="footer-col" style="grid-column: span 2;">
-                <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
-                    <rect x="0" y="5" width="5" height="30" fill="#0066ff"/>
-                    <text x="15" y="28" fill="white" style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
-                </svg>
-                <p style="color: #444; font-size: 14px; max-width: 300px;">Профессиональный инструмент для геймеров, созданный геймерами. Найди свою команду за секунды.</p>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" style="grid-column: span 2;">
+                    <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
+                        <rect x="0" y="5" width="5" height="30" fill="#0066ff" />
+                        <text x="15" y="28" fill="white"
+                            style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
+                    </svg>
+
+                </div>
+                <div class="footer-col">
+                    <h4>Продукт</h4>
+                    <ul>
+                        <li><a href="brows.html">Игроки</a></li>
+                        <li><a href="clans.html">Кланы</a></li>
+                        <li><a href="tournament.html">Турниры</a></li>
+                        <li><a href="games.html">Игры</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ресурсы</h4>
+                    <ul>
+                        <li><a href="brows.html">Люди в поиске</a></li>
+                        <li><a href="index.html">Партнеры платформы</a></li>
+                        <li><a href="index.html">Преимущества</a></li>
+                        <li><a href="message.html">Сообщения</a></li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-col"><h4>Продукт</h4><ul><li><a href="brows.html">Игроки</a></li><li><a href="clans.html">Команды</a></li><li><a href="tournament.html">Турниры</a></li><li><a href="#">Premium</a></li></ul></div>
-            <div class="footer-col"><h4>Ресурсы</h4><ul><li><a href="#">Блог</a></li><li><a href="#">FAQ</a></li><li><a href="#">Поддержка</a></li><li><a href="#">Правила</a></li></ul></div>
         </div>
-    </div>
-</footer>
+    </footer>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-function toggleMenu() {
-    const menu = document.getElementById('mobile-menu');
-    const icon = document.getElementById('burger-icon');
-    menu.classList.toggle('active');
-    icon.className = menu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
-}
-function checkAuth() {
-    try {
-        const user = JSON.parse(localStorage.getItem('currentUser'));
-        if (!user || !user.username) return;
-        const authBtns = document.getElementById('auth-buttons');
-        const profileIcon = document.getElementById('header-profile-icon');
-        if (authBtns) authBtns.style.display = 'none';
-        const ma = document.getElementById('mobile-auth'); if (ma) ma.style.display = 'none';
-        if (profileIcon) { profileIcon.style.display = 'flex'; profileIcon.innerText = user.username[0].toUpperCase(); }
-        if (user.isAdmin) {
-            const al = document.getElementById('admin-link'); if (al) al.style.display = 'inline-block';
-            const mal = document.getElementById('mobile-admin-link'); if (mal) mal.classList.add('visible');
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('burger-icon');
+            menu.classList.toggle('active');
+            icon.className = menu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
         }
-    } catch(e) {}
-}
-function checkMsgAuth(e) {
-    try {
-        const user = JSON.parse(localStorage.getItem('currentUser'));
-        if (!user || !user.username) { if (e) e.preventDefault(); alert('Для доступа к сообщениям необходимо авторизоваться.'); window.location.href = 'auth.html'; return false; }
-        return true;
-    } catch(e) { return false; }
-}
-checkAuth();
-AOS.init();
-const GAMES_DB = [
-    { title: 'Valorant', genre: 'Tactical FPS', players: '1,240', img: 'img/valorant.jpg', roles: ['Duelist', 'Controller', 'Initiator', 'Sentinel'], desc: 'Тактический шутер от Riot Games.' },
-    { title: 'CS2', genre: 'Competitive FPS', players: '3,102', img: 'img/cs2.jpg', roles: ['Sniper', 'Entry Fragger', 'Support', 'IGL'], desc: 'Глобальное обновление классики.' },
-    { title: 'Dota 2', genre: 'MOBA Strategy', players: '860', img: 'img/dota.jpg', roles: ['Carry', 'Mid', 'Offlane', 'Support'], desc: 'Битва за Древних.' },
-    { title: 'Apex Legends', genre: 'Battle Royale', players: '540', img: 'img/apex.jpg', roles: ['Icarus', 'Wraith Main', 'Gibby', 'Fragger'], desc: 'Динамичный баттл-рояль.' },
-    { title: 'Rust', genre: 'Survival Hardcore', players: '420', img: 'img/rust.jpg', roles: ['Builder', 'Farmer', 'PVPer', 'Pilot'], desc: 'Выживание в суровом мире.' },
-    { title: 'League of Legends', genre: 'MOBA Strategy', players: '2,100', img: 'img/leage.jpg', roles: ['Top', 'Jungle', 'Mid', 'ADC', 'Support'], desc: 'Поиск дуо-партнеров по линиям.' }
-];
-const container = document.getElementById('games-container');
-const searchInput = document.getElementById('game-search');
-const sortSelect = document.getElementById('sort-filter');
-const modal = document.getElementById('gameModal');
-function renderGames(data) {
-    container.innerHTML = data.map((g, i) => {
-        const originalIdx = GAMES_DB.findIndex(og => og.title === g.title);
-        return `
+        function checkAuth() {
+            try {
+                const user = JSON.parse(localStorage.getItem('currentUser'));
+                if (!user || !user.username) return;
+                const authBtns = document.getElementById('auth-buttons');
+                const profileIcon = document.getElementById('header-profile-icon');
+                if (authBtns) authBtns.style.display = 'none';
+                const ma = document.getElementById('mobile-auth'); if (ma) ma.style.display = 'none';
+                if (profileIcon) { profileIcon.style.display = 'flex'; profileIcon.innerText = user.username[0].toUpperCase(); }
+                if (user.isAdmin) {
+                    const al = document.getElementById('admin-link'); if (al) al.style.display = 'inline-block';
+                    const mal = document.getElementById('mobile-admin-link'); if (mal) mal.classList.add('visible');
+                }
+            } catch (e) { }
+        }
+        function checkMsgAuth(e) {
+            try {
+                const user = JSON.parse(localStorage.getItem('currentUser'));
+                if (!user || !user.username) { if (e) e.preventDefault(); alert('Для доступа к сообщениям необходимо авторизоваться.'); window.location.href = 'auth.html'; return false; }
+                return true;
+            } catch (e) { return false; }
+        }
+        checkAuth();
+        AOS.init();
+        const GAMES_DB = [
+            { title: 'Valorant', genre: 'Tactical FPS', players: '1,240', img: 'img/valorant.jpg', roles: ['Duelist', 'Controller', 'Initiator', 'Sentinel'], desc: 'Тактический шутер от Riot Games.' },
+            { title: 'CS2', genre: 'Competitive FPS', players: '3,102', img: 'img/cs2.jpg', roles: ['Sniper', 'Entry Fragger', 'Support', 'IGL'], desc: 'Глобальное обновление классики.' },
+            { title: 'Dota 2', genre: 'MOBA Strategy', players: '860', img: 'img/dota.jpg', roles: ['Carry', 'Mid', 'Offlane', 'Support'], desc: 'Битва за Древних.' },
+            { title: 'Apex Legends', genre: 'Battle Royale', players: '540', img: 'img/apex.jpg', roles: ['Icarus', 'Wraith Main', 'Gibby', 'Fragger'], desc: 'Динамичный баттл-рояль.' },
+            { title: 'Rust', genre: 'Survival Hardcore', players: '420', img: 'img/rust.jpg', roles: ['Builder', 'Farmer', 'PVPer', 'Pilot'], desc: 'Выживание в суровом мире.' },
+            { title: 'League of Legends', genre: 'MOBA Strategy', players: '2,100', img: 'img/leage.jpg', roles: ['Top', 'Jungle', 'Mid', 'ADC', 'Support'], desc: 'Поиск дуо-партнеров по линиям.' }
+        ];
+        const container = document.getElementById('games-container');
+        const searchInput = document.getElementById('game-search');
+        const sortSelect = document.getElementById('sort-filter');
+        const modal = document.getElementById('gameModal');
+        function renderGames(data) {
+            container.innerHTML = data.map((g, i) => {
+                const originalIdx = GAMES_DB.findIndex(og => og.title === g.title);
+                return `
             <div class="game-card" data-aos="reveal" data-aos-delay="${i * 50}" onclick="openModal(${originalIdx})">
                 <img src="${g.img}" alt="${g.title}">
                 <div class="game-info-overlay">
@@ -199,35 +231,36 @@ function renderGames(data) {
                 </div>
             </div>
         `;
-    }).join('');
-    AOS.refresh();
-}
-function updateGames() {
-    let filtered = [...GAMES_DB];
-    const term = searchInput.value.toLowerCase();
-    if (term) filtered = filtered.filter(g => g.title.toLowerCase().includes(term));
-    const sort = sortSelect.value;
-    if (sort === 'alphabet') filtered.sort((a, b) => a.title.localeCompare(b.title));
-    if (sort === 'genre') filtered.sort((a, b) => a.genre.localeCompare(b.genre));
-    renderGames(filtered);
-}
-searchInput.addEventListener('input', updateGames);
-sortSelect.addEventListener('change', updateGames);
-renderGames(GAMES_DB);
-function openModal(idx) {
-    const g = GAMES_DB[idx];
-    if (!g) return;
-    document.getElementById('m-title').innerText = g.title;
-    document.getElementById('m-genre').innerText = g.genre;
-    document.getElementById('m-players').innerText = g.players;
-    document.getElementById('m-desc').innerText = g.desc;
-    document.getElementById('m-roles').innerHTML = g.roles.map(r => `<span class="role-tag">${r}</span>`).join('');
-    document.getElementById('m-link').href = `brows.html?game=${g.title}`;
-    document.getElementById('m-img-wrap').innerHTML = `<img src="${g.img}" alt="${g.title}">`;
-    modal.style.display = 'flex';
-}
-function closeModal() { modal.style.display = 'none'; }
-window.onclick = (e) => { if(e.target === modal) closeModal(); }
+            }).join('');
+            AOS.refresh();
+        }
+        function updateGames() {
+            let filtered = [...GAMES_DB];
+            const term = searchInput.value.toLowerCase();
+            if (term) filtered = filtered.filter(g => g.title.toLowerCase().includes(term));
+            const sort = sortSelect.value;
+            if (sort === 'alphabet') filtered.sort((a, b) => a.title.localeCompare(b.title));
+            if (sort === 'genre') filtered.sort((a, b) => a.genre.localeCompare(b.genre));
+            renderGames(filtered);
+        }
+        searchInput.addEventListener('input', updateGames);
+        sortSelect.addEventListener('change', updateGames);
+        renderGames(GAMES_DB);
+        function openModal(idx) {
+            const g = GAMES_DB[idx];
+            if (!g) return;
+            document.getElementById('m-title').innerText = g.title;
+            document.getElementById('m-genre').innerText = g.genre;
+            document.getElementById('m-players').innerText = g.players;
+            document.getElementById('m-desc').innerText = g.desc;
+            document.getElementById('m-roles').innerHTML = g.roles.map(r => `<span class="role-tag">${r}</span>`).join('');
+            document.getElementById('m-link').href = `brows.html?game=${g.title}`;
+            document.getElementById('m-img-wrap').innerHTML = `<img src="${g.img}" alt="${g.title}">`;
+            modal.style.display = 'flex';
+        }
+        function closeModal() { modal.style.display = 'none'; }
+        window.onclick = (e) => { if (e.target === modal) closeModal(); }
     </script>
 </body>
+
 </html>

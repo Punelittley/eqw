@@ -1,59 +1,65 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GGLINK</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="header_footer.css">
     <link rel="stylesheet" href="styles/message.css">
 
 </head>
+
 <body>
-<header>
-    <div class="container">
-        <div class="nav-inner">
-            <a href="index.html" class="logo">
-                <img src="assets/logo.svg" alt="GGLINK Logo">
-            </a>
-            <nav class="nav-menu">
-                <a href="brows.html">Найти тиммейта</a>
-                <a href="games.html">Библиотека игр</a>
-                <a href="tournament.html">Турниры</a>
-                <a href="clans.html">Кланы</a>
-            </nav>
-            <div class="header-actions">
-                <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
-                    <i class="fas fa-comment-dots"></i>
+    <header>
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.svg" alt="GGLINK Logo">
                 </a>
-                <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-                <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
-                <span id="auth-buttons">
-                    <a href="auth.html" style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
-                    <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
-                </span>
-                <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
-                    <i class="fas fa-bars" id="burger-icon"></i>
-                </button>
+                <nav class="nav-menu">
+                    <a href="brows.html">Найти тиммейта</a>
+                    <a href="games.html">Библиотека игр</a>
+                    <a href="tournament.html">Турниры</a>
+                    <a href="clans.html">Кланы</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
+                        <i class="fas fa-comment-dots"></i>
+                    </a>
+                    <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
+                    <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
+                    <span id="auth-buttons">
+                        <a href="auth.html"
+                            style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
+                        <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
+                    </span>
+                    <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
+                        <i class="fas fa-bars" id="burger-icon"></i>
+                    </button>
+                </div>
             </div>
         </div>
-    </div>
-</header>
+    </header>
 
-<div class="mobile-menu" id="mobile-menu">
-    <a href="brows.html">Найти тиммейта</a>
-    <a href="games.html">Библиотека игр</a>
-    <a href="tournament.html">Турниры</a>
-    <a href="clans.html">Кланы</a>
-    <a href="message.html">Сообщения</a>
-    <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-    <div class="mobile-auth" id="mobile-auth">
-        <a href="auth.html">Войти</a>
-        <a href="auth.html" class="btn btn-blue">Регистрация</a>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="brows.html">Найти тиммейта</a>
+        <a href="games.html">Библиотека игр</a>
+        <a href="tournament.html">Турниры</a>
+        <a href="clans.html">Кланы</a>
+        <a href="message.html">Сообщения</a>
+        <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i>
+            Админ</a>
+        <div class="mobile-auth" id="mobile-auth">
+            <a href="auth.html">Войти</a>
+            <a href="auth.html" class="btn btn-blue">Регистрация</a>
+        </div>
     </div>
-</div>
 
 
     <div class="messenger-layout">
@@ -68,7 +74,8 @@
                 <div class="call-grid" id="call-grid">
                     <div class="call-user-card" id="call-local">
                         <div style="text-align: center;">
-                            <div class="avatar-sm" style="width:100px; height:100px; font-size:40px; margin: 0 auto 15px;">U</div>
+                            <div class="avatar-sm"
+                                style="width:100px; height:100px; font-size:40px; margin: 0 auto 15px;">U</div>
                             <div id="call-target-name">User</div>
                         </div>
                     </div>
@@ -76,7 +83,8 @@
                 <div class="call-controls">
                     <button class="c-btn"><i class="fas fa-microphone"></i></button>
                     <button class="c-btn"><i class="fas fa-video"></i></button>
-                    <button class="c-btn c-btn-hangup" onclick="toggleCall(false)"><i class="fas fa-phone-slash"></i></button>
+                    <button class="c-btn c-btn-hangup" onclick="toggleCall(false)"><i
+                            class="fas fa-phone-slash"></i></button>
                 </div>
             </div>
             <div class="chat-header">
@@ -85,7 +93,9 @@
                     <div class="avatar-sm" id="chat-avatar">?</div>
                     <div>
                         <div class="name" id="chat-with-name">Выберите собеседника</div>
-                        <div style="font-size: 10px; color: #00ff88; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">В сети</div>
+                        <div
+                            style="font-size: 10px; color: #00ff88; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">
+                            В сети</div>
                     </div>
                 </div>
                 <div style="display: flex; gap: 25px;">
@@ -95,10 +105,12 @@
             </div>
             <div class="messages-area" id="box"></div>
             <div class="input-bar">
-                <label class="icon-btn"><i class="fas fa-image"></i><input type="file" id="img-in" hidden accept="image/*"></label>
+                <label class="icon-btn"><i class="fas fa-image"></i><input type="file" id="img-in" hidden
+                        accept="image/*"></label>
                 <i class="fas fa-microphone icon-btn" id="mic-btn" title="Hold to record voice"></i>
                 <input type="text" id="msg-in" placeholder="Напишите сообщение">
-                <button onclick="send()" style="background:var(--accent); border:none; color:white; padding:12px 25px; font-weight:700; cursor:pointer; font-family:var(--font-head); font-size:12px;">Отправить</button>
+                <button onclick="send()"
+                    style="background:var(--accent); border:none; color:white; padding:12px 25px; font-weight:700; cursor:pointer; font-family:var(--font-head); font-size:12px;">Отправить</button>
             </div>
         </main>
     </div>
@@ -106,7 +118,7 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
 
-        (function() {
+        (function () {
             try {
                 const user = JSON.parse(localStorage.getItem('currentUser'));
                 if (!user || !user.username) {
@@ -114,7 +126,7 @@
                     window.location.href = 'auth.html';
                     return;
                 }
-            } catch(e) {
+            } catch (e) {
                 window.location.href = 'auth.html';
             }
         })();
@@ -126,27 +138,27 @@
             menu.classList.toggle('active');
             icon.className = menu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
         }
-function checkAuth() {
-    try {
-        const user = JSON.parse(localStorage.getItem('currentUser'));
-        if (!user || !user.username) return;
-        const authBtns = document.getElementById('auth-buttons');
-        const profileIcon = document.getElementById('header-profile-icon');
-        const adminLink = document.getElementById('admin-link');
-        const mobileAdminLink = document.getElementById('mobile-admin-link');
+        function checkAuth() {
+            try {
+                const user = JSON.parse(localStorage.getItem('currentUser'));
+                if (!user || !user.username) return;
+                const authBtns = document.getElementById('auth-buttons');
+                const profileIcon = document.getElementById('header-profile-icon');
+                const adminLink = document.getElementById('admin-link');
+                const mobileAdminLink = document.getElementById('mobile-admin-link');
 
-        if (authBtns) authBtns.style.display = 'none';
-        const ma = document.getElementById('mobile-auth'); if (ma) ma.style.display = 'none';
-        if (profileIcon) {
-            profileIcon.style.display = 'flex';
-            profileIcon.innerText = user.username[0].toUpperCase();
+                if (authBtns) authBtns.style.display = 'none';
+                const ma = document.getElementById('mobile-auth'); if (ma) ma.style.display = 'none';
+                if (profileIcon) {
+                    profileIcon.style.display = 'flex';
+                    profileIcon.innerText = user.username[0].toUpperCase();
+                }
+                if (user.isAdmin) {
+                    if (adminLink) adminLink.style.display = 'inline-block';
+                    if (mobileAdminLink) mobileAdminLink.classList.add('visible');
+                }
+            } catch (e) { }
         }
-        if (user.isAdmin) {
-            if (adminLink) adminLink.style.display = 'inline-block';
-            if (mobileAdminLink) mobileAdminLink.classList.add('visible');
-        }
-    } catch(e) {}
-}
 
         function checkMsgAuth(e) {
             try {
@@ -158,13 +170,13 @@ function checkAuth() {
                     return false;
                 }
                 return true;
-            } catch(e) { return false; }
+            } catch (e) { return false; }
         }
         checkAuth();
 
         const socket = io();
         const currentUser = JSON.parse(localStorage.getItem('currentUser'));
-        const myNick = currentUser ? currentUser.username : "User_" + Math.floor(Math.random() * 1000);        
+        const myNick = currentUser ? currentUser.username : "User_" + Math.floor(Math.random() * 1000);
         let currentTarget = null;
         async function loadUsers() {
             try {
@@ -185,7 +197,7 @@ function checkAuth() {
                         </div>
                     </div>
                 `).join('');
-            } catch(e) {
+            } catch (e) {
                 console.log('Не удалось загрузить пользователей');
             }
         }
@@ -194,22 +206,22 @@ function checkAuth() {
         const toUser = params.get('to');
         if (toUser) startChatWith(toUser);
 
-function startChatWith(name) {
-    currentTarget = name;
-    document.getElementById('chat-with-name').innerText = name;
-    document.getElementById('chat-avatar').innerText = name[0].toUpperCase();
-    document.getElementById('call-target-name').innerText = name;
-    document.getElementById('box').innerHTML = "";
-    document.querySelectorAll('.contact-item').forEach(el => el.classList.remove('active'));
-    const roomId = [myNick, name].sort().join('_');
-    socket.emit('join_room', roomId);
+        function startChatWith(name) {
+            currentTarget = name;
+            document.getElementById('chat-with-name').innerText = name;
+            document.getElementById('chat-avatar').innerText = name[0].toUpperCase();
+            document.getElementById('call-target-name').innerText = name;
+            document.getElementById('box').innerHTML = "";
+            document.querySelectorAll('.contact-item').forEach(el => el.classList.remove('active'));
+            const roomId = [myNick, name].sort().join('_');
+            socket.emit('join_room', roomId);
 
-    document.querySelector('.messenger-layout').classList.add('chat-active');
-}
+            document.querySelector('.messenger-layout').classList.add('chat-active');
+        }
 
-function backToContacts() {
-    document.querySelector('.messenger-layout').classList.remove('chat-active');
-}
+        function backToContacts() {
+            document.querySelector('.messenger-layout').classList.remove('chat-active');
+        }
 
 
         function appendMsg(m) {
@@ -217,7 +229,7 @@ function backToContacts() {
             const isMine = m.sender === myNick;
             const div = document.createElement('div');
             div.className = `message ${isMine ? 'mine' : 'theirs'}`;
-            
+
             let contentHtml = `<div>${m.content}</div>`;
             if (m.type === 'image') contentHtml = `<img src="${m.content}">`;
             if (m.type === 'voice') contentHtml = `<audio src="${m.content}" controls></audio>`;
@@ -265,7 +277,7 @@ function backToContacts() {
             mediaRec.ondataavailable = e => chunks.push(e.data);
         };
         mic.onmouseup = () => {
-            if(!mediaRec) return;
+            if (!mediaRec) return;
             mediaRec.stop(); mic.classList.remove('recording');
             mediaRec.onstop = () => {
                 const blob = new Blob(chunks, { type: 'audio/ogg' });
@@ -280,7 +292,8 @@ function backToContacts() {
             document.getElementById('view-call').style.display = show ? 'flex' : 'none';
         }
 
-        document.getElementById('msg-in').onkeydown = e => { if(e.key === 'Enter') send(); };
+        document.getElementById('msg-in').onkeydown = e => { if (e.key === 'Enter') send(); };
     </script>
 </body>
+
 </html>

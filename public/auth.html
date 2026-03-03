@@ -1,56 +1,61 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GGLINK</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@500;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="header_footer.css">
-   <link rel="stylesheet" href="styles/auth.css">
+    <link rel="stylesheet" href="styles/auth.css">
 </head>
+
 <body>
-<header>
-    <div class="container">
-        <div class="nav-inner">
-            <a href="index.html" class="logo">
-                <img src="assets/logo.svg" alt="GGLINK Logo">
-            </a>
-            <nav class="nav-menu">
-                <a href="brows.html">Найти тиммейта</a>
-                <a href="games.html">Библиотека игр</a>
-                <a href="tournament.html">Турниры</a>
-                <a href="clans.html">Кланы</a>
-            </nav>
-            <div class="header-actions">
-                <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
-                    <i class="fas fa-comment-dots"></i>
+    <header>
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.svg" alt="GGLINK Logo">
                 </a>
-                <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-                <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
-                <span id="auth-buttons">
-                    <a href="auth.html" style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
-                    <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
-                </span>
-                <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
-                    <i class="fas fa-bars" id="burger-icon"></i>
-                </button>
+                <nav class="nav-menu">
+                    <a href="brows.html">Найти тиммейта</a>
+                    <a href="games.html">Библиотека игр</a>
+                    <a href="tournament.html">Турниры</a>
+                    <a href="clans.html">Кланы</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
+                        <i class="fas fa-comment-dots"></i>
+                    </a>
+                    <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
+                    <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
+                    <span id="auth-buttons">
+                        <a href="auth.html"
+                            style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
+                        <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
+                    </span>
+                    <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
+                        <i class="fas fa-bars" id="burger-icon"></i>
+                    </button>
+                </div>
             </div>
         </div>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="brows.html">Найти тиммейта</a>
+        <a href="games.html">Библиотека игр</a>
+        <a href="tournament.html">Турниры</a>
+        <a href="clans.html">Кланы</a>
+        <a href="message.html">Сообщения</a>
+        <div class="mobile-auth" id="mobile-auth">
+            <a href="auth.html">Войти</a>
+            <a href="auth.html" class="btn btn-blue">Регистрация</a>
+        </div>
     </div>
-</header>
-<div class="mobile-menu" id="mobile-menu">
-    <a href="brows.html">Найти тиммейта</a>
-    <a href="games.html">Библиотека игр</a>
-    <a href="tournament.html">Турниры</a>
-    <a href="clans.html">Кланы</a>
-    <a href="message.html">Сообщения</a>
-    <div class="mobile-auth" id="mobile-auth">
-        <a href="auth.html">Войти</a>
-        <a href="auth.html" class="btn btn-blue">Регистрация</a>
-    </div>
-</div>
     <div class="auth-wrap">
         <div class="auth-card" data-aos="reveal">
             <div id="login-form">
@@ -74,13 +79,15 @@
                     <div style="flex:1; height:1px; background: var(--border);"></div>
                 </div>
                 <a href="/auth/steam" style="text-decoration: none;">
-                    <button class="btn-primary" style="background: #171a21; border: 1px solid #2a475e; display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 0;">
+                    <button class="btn-primary"
+                        style="background: #171a21; border: 1px solid #2a475e; display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 0;">
                         <i class="fab fa-steam" style="font-size: 20px;"></i>
                         Войти через STEAM
                     </button>
                 </a>
                 <a href="/auth/discord" style="text-decoration: none;">
-                    <button class="btn-primary" style="background: #5865F2; border: 1px solid #4752C4; display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 10px;">
+                    <button class="btn-primary"
+                        style="background: #5865F2; border: 1px solid #4752C4; display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 10px;">
                         <i class="fab fa-discord" style="font-size: 20px;"></i>
                         Войти через DISCORD
                     </button>
@@ -121,21 +128,38 @@
             </div>
         </div>
     </div>
-<footer>
-    <div class="container">
-        <div class="footer-grid">
-            <div class="footer-col" style="grid-column: span 2;">
-                <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
-                    <rect x="0" y="5" width="5" height="30" fill="#0066ff"/>
-                    <text x="15" y="28" fill="white" style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
-                </svg>
-                <p style="color: #444; font-size: 14px; max-width: 300px;">Профессиональный инструмент для геймеров, созданный геймерами. Найди свою команду за секунды.</p>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" style="grid-column: span 2;">
+                    <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
+                        <rect x="0" y="5" width="5" height="30" fill="#0066ff" />
+                        <text x="15" y="28" fill="white"
+                            style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
+                    </svg>
+
+                </div>
+                <div class="footer-col">
+                    <h4>Продукт</h4>
+                    <ul>
+                          <li><a href="brows.html">Игроки</a></li>
+                        <li><a href="clans.html">Кланы</a></li>
+                        <li><a href="tournament.html">Турниры</a></li>
+                        <li><a href="games.html">Игры</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ресурсы</h4>
+                    <ul>
+                        <li><a href="brows.html">Люди в поиске</a></li>
+                        <li><a href="index.html">Партнеры платформы</a></li>
+                        <li><a href="index.html">Преимущества</a></li>
+                        <li><a href="message.html">Сообщения</a></li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-col"><h4>Продукт</h4><ul><li><a href="brows.html">Игроки</a></li><li><a href="clans.html">Команды</a></li><li><a href="tournament.html">Турниры</a></li><li><a href="#">Premium</a></li></ul></div>
-            <div class="footer-col"><h4>Ресурсы</h4><ul><li><a href="#">Блог</a></li><li><a href="#">FAQ</a></li><li><a href="#">Поддержка</a></li><li><a href="#">Правила</a></li></ul></div>
         </div>
-    </div>
-</footer>
+    </footer>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init();
@@ -163,7 +187,7 @@
                     adminLink.style.display = 'inline-block';
                 }
                 window.location.href = 'index.html';
-            } catch(e) {}
+            } catch (e) { }
         }
         checkAuth();
         function checkMsgAuth(e) {
@@ -176,7 +200,7 @@
                     return false;
                 }
                 return true;
-            } catch(e) { return false; }
+            } catch (e) { return false; }
         }
         function showForm(mode) {
             const login = document.getElementById('login-form');
@@ -192,7 +216,7 @@
             try {
                 const res = await fetch('/api/login', {
                     method: 'POST',
-                    headers: {'Content-Type': 'application/json'},
+                    headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ email, password })
                 });
                 const data = await res.json();
@@ -223,7 +247,7 @@
             try {
                 const res = await fetch('/api/register', {
                     method: 'POST',
-                    headers: {'Content-Type': 'application/json'},
+                    headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify(payload)
                 });
                 const data = await res.json();
@@ -251,4 +275,5 @@
         }
     </script>
 </body>
+
 </html>

@@ -1,67 +1,75 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GGLINK</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@500;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="header_footer.css">
-  <link rel="stylesheet" href="styles/clans.css">
+    <link rel="stylesheet" href="styles/clans.css">
 </head>
+
 <body>
     <header>
-    <div class="container">
-        <div class="nav-inner">
-            <a href="/" class="logo">
-                <img src="/assets/logo.svg" alt="GGLINK Logo">
-            </a>
-            <nav class="nav-menu">
-                <a href="brows.html">Найти тиммейта</a>
-                <a href="games.html">Библиотека игр</a>
-                <a href="tournament.html">Турниры</a>
-                <a href="clans.html">Кланы</a>
-            </nav>
-            <div class="header-actions">
-                <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
-                    <i class="fas fa-comment-dots"></i>
+        <div class="container">
+            <div class="nav-inner">
+                <a href="/" class="logo">
+                    <img src="/assets/logo.svg" alt="GGLINK Logo">
                 </a>
-                <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-                <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
-                <span id="auth-buttons">
-                    <a href="auth.html" style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
-                    <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
-                </span>
-                <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
-                    <i class="fas fa-bars" id="burger-icon"></i>
-                </button>
+                <nav class="nav-menu">
+                    <a href="brows.html">Найти тиммейта</a>
+                    <a href="games.html">Библиотека игр</a>
+                    <a href="tournament.html">Турниры</a>
+                    <a href="clans.html">Кланы</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
+                        <i class="fas fa-comment-dots"></i>
+                    </a>
+                    <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
+                    <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
+                    <span id="auth-buttons">
+                        <a href="auth.html"
+                            style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
+                        <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
+                    </span>
+                    <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
+                        <i class="fas fa-bars" id="burger-icon"></i>
+                    </button>
+                </div>
             </div>
         </div>
-    </div>
-</header>
+    </header>
 
-<div class="mobile-menu" id="mobile-menu">
-    <a href="brows.html">Найти тиммейта</a>
-    <a href="games.html">Библиотека игр</a>
-    <a href="tournament.html">Турниры</a>
-    <a href="clans.html">Кланы</a>
-    <a href="message.html">Сообщения</a>
-    <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-    <div class="mobile-auth" id="mobile-auth">
-        <a href="auth.html">Войти</a>
-        <a href="auth.html" class="btn btn-blue">Регистрация</a>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="brows.html">Найти тиммейта</a>
+        <a href="games.html">Библиотека игр</a>
+        <a href="tournament.html">Турниры</a>
+        <a href="clans.html">Кланы</a>
+        <a href="message.html">Сообщения</a>
+        <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i>
+            Админ</a>
+        <div class="mobile-auth" id="mobile-auth">
+            <a href="auth.html">Войти</a>
+            <a href="auth.html" class="btn btn-blue">Регистрация</a>
+        </div>
     </div>
-</div>
 
 
     <main class="container">
         <section class="hero" data-aos="reveal">
             <div>
                 <h1>Кланы <br> </h1>
-                <p style="color:var(--gray); margin-top:20px;">Вступайте в кланы или создайте свой собственный альянс.</p>
+                <p style="color:var(--gray); margin-top:20px;">Вступайте в кланы или создайте свой собственный альянс.
+                </p>
             </div>
-            <a href="clan_create.html" class="btn-create-trigger" onclick="return checkCreateAuth(event)">+ Создать отряд</a>
+            <a href="clan_create.html" class="btn-create-trigger" onclick="return checkCreateAuth(event)">+ Создать
+                отряд</a>
         </section>
         <div class="clan-grid" id="clan-list"></div>
     </main>
@@ -71,72 +79,89 @@
             <div class="footer-grid">
                 <div class="footer-col" style="grid-column: span 2;">
                     <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
-                        <rect x="0" y="5" width="5" height="30" fill="#0066ff"/>
-                        <text x="15" y="28" fill="white" style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
+                        <rect x="0" y="5" width="5" height="30" fill="#0066ff" />
+                        <text x="15" y="28" fill="white"
+                            style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
                     </svg>
-                    <p style="color: #444; font-size: 14px; max-width: 300px;">Профессиональный инструмент для геймеров, созданный геймерами. Найди свою команду за секунды.</p>
+
                 </div>
-                <div class="footer-col"><h4>Продукт</h4><ul><li><a href="brows.html">Игроки</a></li><li><a href="clans.html">Команды</a></li><li><a href="tournament.html">Турниры</a></li><li><a href="#">Premium</a></li></ul></div>
-                <div class="footer-col"><h4>Ресурсы</h4><ul><li><a href="#">Блог</a></li><li><a href="#">FAQ</a></li><li><a href="#">Поддержка</a></li><li><a href="#">Правила</a></li></ul></div>
+                <div class="footer-col">
+                    <h4>Продукт</h4>
+                    <ul>
+                        <li><a href="brows.html">Игроки</a></li>
+                        <li><a href="clans.html">Кланы</a></li>
+                        <li><a href="tournament.html">Турниры</a></li>
+                        <li><a href="games.html">Игры</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ресурсы</h4>
+                    <ul>
+                        <li><a href="brows.html">Люди в поиске</a></li>
+                        <li><a href="index.html">Партнеры платформы</a></li>
+                        <li><a href="index.html">Преимущества</a></li>
+                        <li><a href="message.html">Сообщения</a></li>
+                    </ul>
+                </div>
             </div>
         </div>
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-function toggleMenu() {
-    const menu = document.getElementById('mobile-menu');
-    const icon = document.getElementById('burger-icon');
-    menu.classList.toggle('active');
-    icon.className = menu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
-}
-function checkAuth() {
-    try {
-        const user = JSON.parse(localStorage.getItem('currentUser'));
-        if (!user || !user.username) return;
-        const authBtns = document.getElementById('auth-buttons');
-        const profileIcon = document.getElementById('header-profile-icon');
-        if (authBtns) authBtns.style.display = 'none';
-        const ma = document.getElementById('mobile-auth'); if (ma) ma.style.display = 'none';
-        if (profileIcon) { profileIcon.style.display = 'flex'; profileIcon.innerText = user.username[0].toUpperCase(); }
-        if (user.isAdmin) {
-            const al = document.getElementById('admin-link'); if (al) al.style.display = 'inline-block';
-            const mobileAdminLink = document.getElementById('mobile-admin-link');
-            if (mobileAdminLink) mobileAdminLink.classList.add('visible');
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('burger-icon');
+            menu.classList.toggle('active');
+            icon.className = menu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
         }
-    } catch(e) {}
-}
-
-
-
-function checkMsgAuth(e) {
-    const user = JSON.parse(localStorage.getItem('currentUser'));
-    if (!user || !user.username) { if (e) e.preventDefault(); alert('Для доступа к сообщениям необходимо авторизоваться.'); window.location.href = 'auth.html'; return false; }
-    return true;
-}
-function checkCreateAuth(e) {
-    const user = JSON.parse(localStorage.getItem('currentUser'));
-    if (!user || !user.username) {
-        e.preventDefault();
-        alert('Для создания клана необходимо авторизоваться.');
-        window.location.href = 'auth.html';
-        return false;
-    }
-    return true;
-}
-checkAuth();
-AOS.init();
-
-async function loadClans() {
-    try {
-        const res = await fetch('/api/clans');
-        const clans = await res.json();
-        const container = document.getElementById('clan-list');
-        if (clans.length === 0) {
-            container.innerHTML = '<p style="color:gray; padding:20px;">Кланов пока нет.</p>';
-            return;
+        function checkAuth() {
+            try {
+                const user = JSON.parse(localStorage.getItem('currentUser'));
+                if (!user || !user.username) return;
+                const authBtns = document.getElementById('auth-buttons');
+                const profileIcon = document.getElementById('header-profile-icon');
+                if (authBtns) authBtns.style.display = 'none';
+                const ma = document.getElementById('mobile-auth'); if (ma) ma.style.display = 'none';
+                if (profileIcon) { profileIcon.style.display = 'flex'; profileIcon.innerText = user.username[0].toUpperCase(); }
+                if (user.isAdmin) {
+                    const al = document.getElementById('admin-link'); if (al) al.style.display = 'inline-block';
+                    const mobileAdminLink = document.getElementById('mobile-admin-link');
+                    if (mobileAdminLink) mobileAdminLink.classList.add('visible');
+                }
+            } catch (e) { }
         }
-        container.innerHTML = clans.map((c, i) => `
+
+
+
+        function checkMsgAuth(e) {
+            const user = JSON.parse(localStorage.getItem('currentUser'));
+            if (!user || !user.username) { if (e) e.preventDefault(); alert('Для доступа к сообщениям необходимо авторизоваться.'); window.location.href = 'auth.html'; return false; }
+            return true;
+        }
+        function checkCreateAuth(e) {
+            const user = JSON.parse(localStorage.getItem('currentUser'));
+            if (!user || !user.username) {
+                e.preventDefault();
+                alert('Для создания клана необходимо авторизоваться.');
+                window.location.href = 'auth.html';
+                return false;
+            }
+            return true;
+        }
+        checkAuth();
+        AOS.init();
+
+        async function loadClans() {
+            try {
+                const res = await fetch('/api/clans');
+                const clans = await res.json();
+                const container = document.getElementById('clan-list');
+                if (clans.length === 0) {
+                    container.innerHTML = '<p style="color:gray; padding:20px;">Кланов пока нет.</p>';
+                    return;
+                }
+                container.innerHTML = clans.map((c, i) => `
             <div class="clan-card" data-aos="reveal" data-aos-delay="${i * 100}" onclick="window.location.href='clan_info.html?id=${c.id}'">
                 <div style="font-size:10px; color:var(--accent); font-weight:800; margin-bottom:10px; letter-spacing:2px;"></div>
                 <h2 class="clan-name">${c.name}</h2>
@@ -145,9 +170,10 @@ async function loadClans() {
                 </div>
             </div>
         `).join('');
-    } catch (err) { console.error("Ошибка загрузки:", err); }
-}
-loadClans();
+            } catch (err) { console.error("Ошибка загрузки:", err); }
+        }
+        loadClans();
     </script>
 </body>
+
 </html>

@@ -1,75 +1,110 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GGLINK</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="header_footer.css">
-  <link rel="stylesheet" href="styles/brows.css">
+    <link rel="stylesheet" href="styles/brows.css">
 </head>
+
 <body>
     <header>
-    <div class="container">
-        <div class="nav-inner">
-            <a href="index.html" class="logo"><img src="assets/logo.svg" alt="GGLINK Logo"></a>
-            <nav class="nav-menu">
-                <a href="brows.html">Найти тиммейта</a>
-                <a href="games.html">Библиотека игр</a>
-                <a href="tournament.html">Турниры</a>
-                <a href="clans.html">Кланы</a>
-            </nav>
-            <div class="header-actions">
-                <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)"><i class="fas fa-comment-dots"></i></a>
-                <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-                <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
-                <span id="auth-buttons">
-                    <a href="auth.html" style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
-                    <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
-                </span>
-                <button class="burger-btn" id="burger-btn" onclick="toggleMenu()"><i class="fas fa-bars" id="burger-icon"></i></button>
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="logo"><img src="assets/logo.svg" alt="GGLINK Logo"></a>
+                <nav class="nav-menu">
+                    <a href="brows.html">Найти тиммейта</a>
+                    <a href="games.html">Библиотека игр</a>
+                    <a href="tournament.html">Турниры</a>
+                    <a href="clans.html">Кланы</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)"><i
+                            class="fas fa-comment-dots"></i></a>
+                    <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
+                    <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
+                    <span id="auth-buttons">
+                        <a href="auth.html"
+                            style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
+                        <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
+                    </span>
+                    <button class="burger-btn" id="burger-btn" onclick="toggleMenu()"><i class="fas fa-bars"
+                            id="burger-icon"></i></button>
+                </div>
             </div>
         </div>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="brows.html">Найти тиммейта</a>
+        <a href="games.html">Библиотека игр</a>
+        <a href="tournament.html">Турниры</a>
+        <a href="clans.html">Кланы</a>
+        <a href="message.html">Сообщения</a>
+        <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i>
+            Админ</a>
+        <div class="mobile-auth" id="mobile-auth">
+            <a href="auth.html">Войти</a>
+            <a href="auth.html" class="btn btn-blue">Регистрация</a>
+        </div>
     </div>
-</header>
-<div class="mobile-menu" id="mobile-menu">
-    <a href="brows.html">Найти тиммейта</a>
-    <a href="games.html">Библиотека игр</a>
-    <a href="tournament.html">Турниры</a>
-    <a href="clans.html">Кланы</a>
-    <a href="message.html">Сообщения</a>
-    <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-    <div class="mobile-auth" id="mobile-auth">
-        <a href="auth.html">Войти</a>
-        <a href="auth.html" class="btn btn-blue">Регистрация</a>
-    </div>
-</div>
     <section class="filters-wrap">
         <div class="container f-grid">
-            <div class="f-group"><label>Дисциплина</label><select id="game"><option>Все игры</option><option>Valorant</option><option>CS2</option><option>Dota 2</option></select></div>
-            <div class="f-group"><label>Поиск пользователя</label><input type="text" id="search-input" placeholder="Введите ID или Ник игрока"></div>
-            <div class="f-group"><label>Платформа</label><select><option>Cross-Platform</option><option>PC</option></select></div>
-            <button onclick="load()" style="background:var(--accent); border:none; color:white; padding:16px 30px; font-family:var(--font-head); font-weight:700; cursor:pointer;">Поиск</button>
+            <div class="f-group"><label>Дисциплина</label><select id="game">
+                    <option>Все игры</option>
+                    <option>Valorant</option>
+                    <option>CS2</option>
+                    <option>Dota 2</option>
+                </select></div>
+            <div class="f-group"><label>Поиск пользователя</label><input type="text" id="search-input"
+                    placeholder="Введите ID или Ник игрока"></div>
+            <div class="f-group"><label>Платформа</label><select>
+                    <option>Cross-Platform</option>
+                    <option>PC</option>
+                </select></div>
+            <button onclick="load()"
+                style="background:var(--accent); border:none; color:white; padding:16px 30px; font-family:var(--font-head); font-weight:700; cursor:pointer;">Поиск</button>
         </div>
     </section>
     <main class="container lobby-list" id="list"></main>
- <footer>
-    <div class="container">
-        <div class="footer-grid">
-            <div class="footer-col" style="grid-column: span 2;">
-                <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
-                    <rect x="0" y="5" width="5" height="30" fill="#0066ff"/>
-                    <text x="15" y="28" fill="white" style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
-                </svg>
-                <p style="color: #444; font-size: 14px; max-width: 300px;">Профессиональный инструмент для геймеров, созданный геймерами.</p>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" style="grid-column: span 2;">
+                    <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
+                        <rect x="0" y="5" width="5" height="30" fill="#0066ff" />
+                        <text x="15" y="28" fill="white"
+                            style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
+                    </svg>
+
+                </div>
+                <div class="footer-col">
+                    <h4>Продукт</h4>
+                    <ul>
+                        <li><a href="brows.html">Игроки</a></li>
+                        <li><a href="clans.html">Кланы</a></li>
+                        <li><a href="tournament.html">Турниры</a></li>
+                        <li><a href="games.html">Игры</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ресурсы</h4>
+                    <ul>
+                        <li><a href="brows.html">Люди в поиске</a></li>
+                        <li><a href="index.html">Партнеры платформы</a></li>
+                        <li><a href="index.html">Преимущества</a></li>
+                        <li><a href="message.html">Сообщения</a></li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-col"><h4>Продукт</h4><ul><li><a href="brows.html">Игроки</a></li><li><a href="clans.html">Команды</a></li><li><a href="tournament.html">Турниры</a></li><li><a href="#">Premium</a></li></ul></div>
-            <div class="footer-col"><h4>Ресурсы</h4><ul><li><a href="#">Блог</a></li><li><a href="#">FAQ</a></li><li><a href="#">Поддержка</a></li><li><a href="#">Правила</a></li></ul></div>
         </div>
-    </div>
-</footer>
+    </footer>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init();
@@ -92,7 +127,7 @@
                     const al = document.getElementById('admin-link'); if (al) al.style.display = 'inline-block';
                     const mal = document.getElementById('mobile-admin-link'); if (mal) mal.classList.add('visible');
                 }
-            } catch(e) {}
+            } catch (e) { }
         }
         checkAuth();
         function checkMsgAuth(e) {
@@ -100,7 +135,7 @@
                 const user = JSON.parse(localStorage.getItem('currentUser'));
                 if (!user || !user.username) { if (e) e.preventDefault(); alert('Для доступа к сообщениям необходимо авторизоваться.'); window.location.href = 'auth.html'; return false; }
                 return true;
-            } catch(e) { return false; }
+            } catch (e) { return false; }
         }
         const urlParams = new URLSearchParams(window.location.search);
         const gameFilter = urlParams.get('game');
@@ -131,7 +166,7 @@
                 const extraLine = extras.length > 0 ? `<div class="p-extra">${extras.join(' • ')}</div>` : '';
                 return `
                 <div class="player-strip" data-aos="reveal" onclick="window.location.href='browsplayer.html?id=${p.id}'">
-                    <div class="p-avatar">${p.user_avatar ? '<img src="'+p.user_avatar+'">' : '<i class="fas fa-user"></i>'}</div>
+                    <div class="p-avatar">${p.user_avatar ? '<img src="' + p.user_avatar + '">' : '<i class="fas fa-user"></i>'}</div>
                     <div>
                         <div class="p-nick">${p.nickname}</div>
                         <div class="p-game">${p.game || '—'} // ${p.role || '—'}</div>
@@ -149,4 +184,5 @@
         load();
     </script>
 </body>
+
 </html>

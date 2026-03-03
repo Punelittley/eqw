@@ -770,4 +770,4 @@ io.on('connection', (socket) => {
     });
 });
 
-server.listen(PORT, () => console.log(`GGLINK Terminal: http://localhost:${PORT}`));
+server.listen(PORT, () => console.log(`Сервак GGLINK: http://localhost:${PORT}`));

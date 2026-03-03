@@ -1,174 +1,198 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GGLINK</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@500;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="header_footer.css">
-<link rel="stylesheet" href="styles/clan_info.css">
+    <link rel="stylesheet" href="styles/clan_info.css">
 </head>
+
 <body>
 
-<header>
-    <div class="container">
-        <div class="nav-inner">
-            <a href="/" class="logo">
-                <img src="/assets/logo.svg" alt="GGLINK Logo">
-            </a>
-            <nav class="nav-menu">
-                <a href="brows.html">Найти тиммейта</a>
-                <a href="games.html">Библиотека игр</a>
-                <a href="tournament.html">Турниры</a>
-                <a href="clans.html">Кланы</a>
-            </nav>
-            <div class="header-actions">
-                <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
-                    <i class="fas fa-comment-dots"></i>
+    <header>
+        <div class="container">
+            <div class="nav-inner">
+                <a href="/" class="logo">
+                    <img src="/assets/logo.svg" alt="GGLINK Logo">
                 </a>
-                <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-                <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
-                <span id="auth-buttons">
-                    <a href="auth.html" style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
-                    <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
-                </span>
-                <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
-                    <i class="fas fa-bars" id="burger-icon"></i>
-                </button>
+                <nav class="nav-menu">
+                    <a href="brows.html">Найти тиммейта</a>
+                    <a href="games.html">Библиотека игр</a>
+                    <a href="tournament.html">Турниры</a>
+                    <a href="clans.html">Кланы</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)">
+                        <i class="fas fa-comment-dots"></i>
+                    </a>
+                    <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
+                    <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
+                    <span id="auth-buttons">
+                        <a href="auth.html"
+                            style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
+                        <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
+                    </span>
+                    <button class="burger-btn" id="burger-btn" onclick="toggleMenu()">
+                        <i class="fas fa-bars" id="burger-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="brows.html">Найти тиммейта</a>
+        <a href="games.html">Библиотека игр</a>
+        <a href="tournament.html">Турниры</a>
+        <a href="clans.html">Кланы</a>
+        <a href="message.html">Сообщения</a>
+        <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i>
+            Админ</a>
+        <div class="mobile-auth" id="mobile-auth">
+            <a href="auth.html">Войти</a>
+            <a href="auth.html" class="btn btn-blue">Регистрация</a>
+        </div>
+    </div>
+
+
+    <main class="container clan-wrapper" id="clan-root"></main>
+
+    <div class="edit-modal" id="editModal">
+        <div class="edit-modal-content">
+            <h2 style="font-family:var(--font-head); margin-bottom:30px;">Редактировать клан</h2>
+            <label>Описание</label>
+            <textarea id="edit-desc" rows="4"></textarea>
+            <label>Минимальный ранг</label>
+            <input type="text" id="edit-rank">
+            <label>Регион</label>
+            <input type="text" id="edit-region">
+            <div style="display:flex; gap:15px; margin-top:10px;">
+                <button class="btn-join" onclick="saveEdit()">Сохранить</button>
+                <button class="btn-join btn-edit"
+                    onclick="document.getElementById('editModal').style.display='none'">Отмена</button>
             </div>
         </div>
     </div>
-</header>
 
-<div class="mobile-menu" id="mobile-menu">
-    <a href="brows.html">Найти тиммейта</a>
-    <a href="games.html">Библиотека игр</a>
-    <a href="tournament.html">Турниры</a>
-    <a href="clans.html">Кланы</a>
-    <a href="message.html">Сообщения</a>
-    <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-    <div class="mobile-auth" id="mobile-auth">
-        <a href="auth.html">Войти</a>
-        <a href="auth.html" class="btn btn-blue">Регистрация</a>
-    </div>
-</div>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" style="grid-column: span 2;">
+                    <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
+                        <rect x="0" y="5" width="5" height="30" fill="#0066ff" />
+                        <text x="15" y="28" fill="white"
+                            style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
+                    </svg>
 
-
-<main class="container clan-wrapper" id="clan-root"></main>
-
-<div class="edit-modal" id="editModal">
-    <div class="edit-modal-content">
-        <h2 style="font-family:var(--font-head); margin-bottom:30px;">Редактировать клан</h2>
-        <label>Описание</label>
-        <textarea id="edit-desc" rows="4"></textarea>
-        <label>Минимальный ранг</label>
-        <input type="text" id="edit-rank">
-        <label>Регион</label>
-        <input type="text" id="edit-region">
-        <div style="display:flex; gap:15px; margin-top:10px;">
-            <button class="btn-join" onclick="saveEdit()">Сохранить</button>
-            <button class="btn-join btn-edit" onclick="document.getElementById('editModal').style.display='none'">Отмена</button>
-        </div>
-    </div>
-</div>
-
-<footer>
-    <div class="container">
-        <div class="footer-grid">
-            <div class="footer-col" style="grid-column: span 2;">
-                <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
-                    <rect x="0" y="5" width="5" height="30" fill="#0066ff"/>
-                    <text x="15" y="28" fill="white" style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
-                </svg>
-                <p style="color: #444; font-size: 14px; max-width: 300px;">Профессиональный инструмент для геймеров, созданный геймерами. Найди свою команду за секунды.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Продукт</h4>
+                    <ul>
+                        <li><a href="brows.html">Игроки</a></li>
+                        <li><a href="clans.html">Кланы</a></li>
+                        <li><a href="tournament.html">Турниры</a></li>
+                        <li><a href="games.html">Игры</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ресурсы</h4>
+                    <ul>
+                        <li><a href="brows.html">Люди в поиске</a></li>
+                        <li><a href="index.html">Партнеры платформы</a></li>
+                        <li><a href="index.html">Преимущества</a></li>
+                        <li><a href="message.html">Сообщения</a></li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-col"><h4>Продукт</h4><ul><li><a href="brows.html">Игроки</a></li><li><a href="clans.html">Команды</a></li><li><a href="tournament.html">Турниры</a></li><li><a href="#">Premium</a></li></ul></div>
-            <div class="footer-col"><h4>Ресурсы</h4><ul><li><a href="#">Блог</a></li><li><a href="#">FAQ</a></li><li><a href="#">Поддержка</a></li><li><a href="#">Правила</a></li></ul></div>
         </div>
-    </div>
-</footer>
+    </footer>
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-function toggleMenu() {
-    const menu = document.getElementById('mobile-menu');
-    const icon = document.getElementById('burger-icon');
-    menu.classList.toggle('active');
-    icon.className = menu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
-}
-function checkAuth() {
-    try {
-        const user = JSON.parse(localStorage.getItem('currentUser'));
-        if (!user || !user.username) return;
-        const authBtns = document.getElementById('auth-buttons');
-        const profileIcon = document.getElementById('header-profile-icon');
-        if (authBtns) authBtns.style.display = 'none';
-        const ma = document.getElementById('mobile-auth'); if (ma) ma.style.display = 'none';
-        if (profileIcon) { profileIcon.style.display = 'flex'; profileIcon.innerText = user.username[0].toUpperCase(); }
-        if (user.isAdmin) {
-            const al = document.getElementById('admin-link'); if (al) al.style.display = 'inline-block';
-            const mobileAdminLink = document.getElementById('mobile-admin-link');
-            if (mobileAdminLink) mobileAdminLink.classList.add('visible');
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('burger-icon');
+            menu.classList.toggle('active');
+            icon.className = menu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
         }
-    } catch(e) {}
-}
-
-
-function checkMsgAuth(e) {
-    const user = JSON.parse(localStorage.getItem('currentUser'));
-    if (!user || !user.username) { if (e) e.preventDefault(); alert('Для доступа к сообщениям необходимо авторизоваться.'); window.location.href = 'auth.html'; return false; }
-    return true;
-}
-checkAuth();
-AOS.init();
-
-const clanId = new URLSearchParams(window.location.search).get('id');
-let clanData = null;
-
-async function load() {
-    try {
-        const res = await fetch(`/api/clans/${clanId}`);
-        const c = await res.json();
-        clanData = c;
-        const currentUser = JSON.parse(localStorage.getItem('currentUser'));
-        const isLeader = currentUser && currentUser.username === c.leader;
-
-        let isMember = isLeader;
-        if (currentUser && !isLeader) {
+        function checkAuth() {
             try {
-                const mRes = await fetch('/api/me/clans');
-                if (mRes.ok) {
-                    const myClans = await mRes.json();
-                    isMember = myClans.some(mc => mc.id == clanId);
+                const user = JSON.parse(localStorage.getItem('currentUser'));
+                if (!user || !user.username) return;
+                const authBtns = document.getElementById('auth-buttons');
+                const profileIcon = document.getElementById('header-profile-icon');
+                if (authBtns) authBtns.style.display = 'none';
+                const ma = document.getElementById('mobile-auth'); if (ma) ma.style.display = 'none';
+                if (profileIcon) { profileIcon.style.display = 'flex'; profileIcon.innerText = user.username[0].toUpperCase(); }
+                if (user.isAdmin) {
+                    const al = document.getElementById('admin-link'); if (al) al.style.display = 'inline-block';
+                    const mobileAdminLink = document.getElementById('mobile-admin-link');
+                    if (mobileAdminLink) mobileAdminLink.classList.add('visible');
                 }
-            } catch(e) {}
+            } catch (e) { }
         }
 
-        let buttonsHtml = '';
-        if (isLeader) {
-            buttonsHtml = `<button class="btn-join btn-edit" style="margin-top:30px;" onclick="openEditModal()"><i class="fas fa-edit"></i> Редактировать</button>`;
-        } else if (isMember) {
-            buttonsHtml = `<button class="btn-join btn-leave" style="margin-top:30px;" onclick="leaveClan()"><i class="fas fa-sign-out-alt"></i> Покинуть клан</button>`;
-        } else {
-            buttonsHtml = `<button class="btn-join" style="margin-top:30px;" onclick="joinClan()">Request to Join</button>`;
+
+        function checkMsgAuth(e) {
+            const user = JSON.parse(localStorage.getItem('currentUser'));
+            if (!user || !user.username) { if (e) e.preventDefault(); alert('Для доступа к сообщениям необходимо авторизоваться.'); window.location.href = 'auth.html'; return false; }
+            return true;
         }
-        
-        let membersHtml = `<div class="member-card"><span>${c.leader}</span><span class="m-role">Лидер</span></div>`;
-        try {
-            const memRes = await fetch(`/api/clans/${clanId}/members`);
-            if (memRes.ok) {
-                const members = await memRes.json();
-                members.forEach(m => {
-                    if (m.username !== c.leader) {
-                        membersHtml += `<div class="member-card"><span>${m.username}</span><span class="m-role">${m.role || 'Member'}</span></div>`;
+        checkAuth();
+        AOS.init();
+
+        const clanId = new URLSearchParams(window.location.search).get('id');
+        let clanData = null;
+
+        async function load() {
+            try {
+                const res = await fetch(`/api/clans/${clanId}`);
+                const c = await res.json();
+                clanData = c;
+                const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+                const isLeader = currentUser && currentUser.username === c.leader;
+
+                let isMember = isLeader;
+                if (currentUser && !isLeader) {
+                    try {
+                        const mRes = await fetch('/api/me/clans');
+                        if (mRes.ok) {
+                            const myClans = await mRes.json();
+                            isMember = myClans.some(mc => mc.id == clanId);
+                        }
+                    } catch (e) { }
+                }
+
+                let buttonsHtml = '';
+                if (isLeader) {
+                    buttonsHtml = `<button class="btn-join btn-edit" style="margin-top:30px;" onclick="openEditModal()"><i class="fas fa-edit"></i> Редактировать</button>`;
+                } else if (isMember) {
+                    buttonsHtml = `<button class="btn-join btn-leave" style="margin-top:30px;" onclick="leaveClan()"><i class="fas fa-sign-out-alt"></i> Покинуть клан</button>`;
+                } else {
+                    buttonsHtml = `<button class="btn-join" style="margin-top:30px;" onclick="joinClan()">Request to Join</button>`;
+                }
+
+                let membersHtml = `<div class="member-card"><span>${c.leader}</span><span class="m-role">Лидер</span></div>`;
+                try {
+                    const memRes = await fetch(`/api/clans/${clanId}/members`);
+                    if (memRes.ok) {
+                        const members = await memRes.json();
+                        members.forEach(m => {
+                            if (m.username !== c.leader) {
+                                membersHtml += `<div class="member-card"><span>${m.username}</span><span class="m-role">${m.role || 'Member'}</span></div>`;
+                            }
+                        });
                     }
-                });
-            }
-        } catch(e) {}
+                } catch (e) { }
 
-        document.getElementById('clan-root').innerHTML = `
+                document.getElementById('clan-root').innerHTML = `
             <aside class="sidebar" data-aos="reveal">
                 <div class="clan-avatar">
                     ${c.avatar_url ? `<img src="${c.avatar_url}">` : '<i class="fas fa-shield-halved fa-3x" style="color:var(--accent)"></i>'}
@@ -193,52 +217,53 @@ async function load() {
                 </div>
             </section>
         `;
-    } catch (e) {
-        document.getElementById('clan-root').innerHTML = "<h1>CLAN_NOT_FOUND</h1>";
-    }
-}
+            } catch (e) {
+                document.getElementById('clan-root').innerHTML = "<h1>CLAN_NOT_FOUND</h1>";
+            }
+        }
 
-async function joinClan() {
-    const user = JSON.parse(localStorage.getItem('currentUser'));
-    if (!user || !user.username) { alert('Для вступления в клан необходимо авторизоваться.'); window.location.href = 'auth.html'; return; }
-    try {
-        const res = await fetch(`/api/clans/${clanId}/join`, { method: 'POST' });
-        if (res.ok) { alert('Вы вступили в клан!'); location.reload(); }
-        else { const d = await res.json(); alert(d.error || 'Ошибка'); }
-    } catch(e) { alert('Ошибка соединения'); }
-}
+        async function joinClan() {
+            const user = JSON.parse(localStorage.getItem('currentUser'));
+            if (!user || !user.username) { alert('Для вступления в клан необходимо авторизоваться.'); window.location.href = 'auth.html'; return; }
+            try {
+                const res = await fetch(`/api/clans/${clanId}/join`, { method: 'POST' });
+                if (res.ok) { alert('Вы вступили в клан!'); location.reload(); }
+                else { const d = await res.json(); alert(d.error || 'Ошибка'); }
+            } catch (e) { alert('Ошибка соединения'); }
+        }
 
-async function leaveClan() {
-    if (!confirm('Вы уверены, что хотите покинуть клан?')) return;
-    try {
-        const res = await fetch(`/api/clans/${clanId}/leave`, { method: 'POST' });
-        if (res.ok) { alert('Вы покинули клан.'); location.reload(); }
-        else { const d = await res.json(); alert(d.error || 'Ошибка'); }
-    } catch(e) { alert('Ошибка соединения'); }
-}
+        async function leaveClan() {
+            if (!confirm('Вы уверены, что хотите покинуть клан?')) return;
+            try {
+                const res = await fetch(`/api/clans/${clanId}/leave`, { method: 'POST' });
+                if (res.ok) { alert('Вы покинули клан.'); location.reload(); }
+                else { const d = await res.json(); alert(d.error || 'Ошибка'); }
+            } catch (e) { alert('Ошибка соединения'); }
+        }
 
-function openEditModal() {
-    if (!clanData) return;
-    document.getElementById('edit-desc').value = clanData.description || '';
-    document.getElementById('edit-rank').value = clanData.min_rank || '';
-    document.getElementById('edit-region').value = clanData.region || '';
-    document.getElementById('editModal').style.display = 'flex';
-}
+        function openEditModal() {
+            if (!clanData) return;
+            document.getElementById('edit-desc').value = clanData.description || '';
+            document.getElementById('edit-rank').value = clanData.min_rank || '';
+            document.getElementById('edit-region').value = clanData.region || '';
+            document.getElementById('editModal').style.display = 'flex';
+        }
 
-async function saveEdit() {
-    const data = {
-        description: document.getElementById('edit-desc').value,
-        min_rank: document.getElementById('edit-rank').value,
-        region: document.getElementById('edit-region').value
-    };
-    try {
-        const res = await fetch(`/api/clans/${clanId}`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
-        if (res.ok) { document.getElementById('editModal').style.display = 'none'; location.reload(); }
-        else { alert('Ошибка сохранения'); }
-    } catch(e) { alert('Ошибка соединения'); }
-}
+        async function saveEdit() {
+            const data = {
+                description: document.getElementById('edit-desc').value,
+                min_rank: document.getElementById('edit-rank').value,
+                region: document.getElementById('edit-region').value
+            };
+            try {
+                const res = await fetch(`/api/clans/${clanId}`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+                if (res.ok) { document.getElementById('editModal').style.display = 'none'; location.reload(); }
+                else { alert('Ошибка сохранения'); }
+            } catch (e) { alert('Ошибка соединения'); }
+        }
 
-load();
-</script>
+        load();
+    </script>
 </body>
+
 </html>

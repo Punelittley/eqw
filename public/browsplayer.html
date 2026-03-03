@@ -1,52 +1,60 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GGLINK</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="header_footer.css">
     <link rel="stylesheet" href="styles/browsplayer.css">
 
 </head>
+
 <body>
-<header>
-    <div class="container">
-        <div class="nav-inner">
-            <a href="index.html" class="logo"><img src="assets/logo.svg" alt="GGLINK Logo"></a>
-            <nav class="nav-menu">
-                <a href="brows.html">Найти тиммейта</a>
-                <a href="games.html">Библиотека игр</a>
-                <a href="tournament.html">Турниры</a>
-                <a href="clans.html">Кланы</a>
-            </nav>
-            <div class="header-actions">
-                <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)"><i class="fas fa-comment-dots"></i></a>
-                <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-                <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
-                <span id="auth-buttons">
-                    <a href="auth.html" style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
-                    <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
-                </span>
-                <button class="burger-btn" id="burger-btn" onclick="toggleMenu()"><i class="fas fa-bars" id="burger-icon"></i></button>
+    <header>
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="logo"><img src="assets/logo.svg" alt="GGLINK Logo"></a>
+                <nav class="nav-menu">
+                    <a href="brows.html">Найти тиммейта</a>
+                    <a href="games.html">Библиотека игр</a>
+                    <a href="tournament.html">Турниры</a>
+                    <a href="clans.html">Кланы</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="message.html" class="msg-icon" title="Сообщения" onclick="return checkMsgAuth(event)"><i
+                            class="fas fa-comment-dots"></i></a>
+                    <a href="admin.html" class="admin-link" id="admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
+                    <a href="profile.html" class="profile-icon" id="header-profile-icon"></a>
+                    <span id="auth-buttons">
+                        <a href="auth.html"
+                            style="color:var(--gray); text-decoration:none; font-size:12px; font-weight:600; text-transform:uppercase;">Войти</a>
+                        <a href="auth.html" class="btn btn-blue" style="margin-left:10px;">Регистрация</a>
+                    </span>
+                    <button class="burger-btn" id="burger-btn" onclick="toggleMenu()"><i class="fas fa-bars"
+                            id="burger-icon"></i></button>
+                </div>
             </div>
         </div>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="brows.html">Найти тиммейта</a>
+        <a href="games.html">Библиотека игр</a>
+        <a href="tournament.html">Турниры</a>
+        <a href="clans.html">Кланы</a>
+        <a href="message.html">Сообщения</a>
+        <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i>
+            Админ</a>
+        <div class="mobile-auth" id="mobile-auth">
+            <a href="auth.html">Войти</a>
+            <a href="auth.html" class="btn btn-blue">Регистрация</a>
+        </div>
     </div>
-</header>
-<div class="mobile-menu" id="mobile-menu">
-    <a href="brows.html">Найти тиммейта</a>
-    <a href="games.html">Библиотека игр</a>
-    <a href="tournament.html">Турниры</a>
-    <a href="clans.html">Кланы</a>
-    <a href="message.html">Сообщения</a>
-    <a href="admin.html" class="mobile-admin-link" id="mobile-admin-link"><i class="fas fa-shield-alt"></i> Админ</a>
-    <div class="mobile-auth" id="mobile-auth">
-        <a href="auth.html">Войти</a>
-        <a href="auth.html" class="btn btn-blue">Регистрация</a>
-    </div>
-</div>
     <main class="container player-profile" id="player-root">
         <p style="color:var(--gray);">Загрузка данных игрока...</p>
     </main>
@@ -55,59 +63,76 @@
             <div class="footer-grid">
                 <div class="footer-col" style="grid-column: span 2;">
                     <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 30px;">
-                        <rect x="0" y="5" width="5" height="30" fill="#0066ff"/>
-                        <text x="15" y="28" fill="white" style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
+                        <rect x="0" y="5" width="5" height="30" fill="#0066ff" />
+                        <text x="15" y="28" fill="white"
+                            style="font-family:'Space Grotesk'; font-weight:700; font-size:24px; letter-spacing:-1px;">GGLINK</text>
                     </svg>
-                    <p style="color: #444; font-size: 14px; max-width: 300px;">Профессиональный инструмент для геймеров, созданный геймерами.</p>
+
                 </div>
-                <div class="footer-col"><h4>Продукт</h4><ul><li><a href="brows.html">Игроки</a></li><li><a href="clans.html">Команды</a></li><li><a href="tournament.html">Турниры</a></li><li><a href="#">Premium</a></li></ul></div>
-                <div class="footer-col"><h4>Ресурсы</h4><ul><li><a href="#">Блог</a></li><li><a href="#">FAQ</a></li><li><a href="#">Поддержка</a></li><li><a href="#">Правила</a></li></ul></div>
+                <div class="footer-col">
+                    <h4>Продукт</h4>
+                    <ul>
+                        <li><a href="brows.html">Игроки</a></li>
+                        <li><a href="clans.html">Кланы</a></li>
+                        <li><a href="tournament.html">Турниры</a></li>
+                        <li><a href="games.html">Игры</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ресурсы</h4>
+                    <ul>
+                        <li><a href="brows.html">Люди в поиске</a></li>
+                        <li><a href="index.html">Партнеры платформы</a></li>
+                        <li><a href="index.html">Преимущества</a></li>
+                        <li><a href="message.html">Сообщения</a></li>
+                    </ul>
+                </div>
             </div>
         </div>
     </footer>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-function toggleMenu() {
-    const menu = document.getElementById('mobile-menu');
-    const icon = document.getElementById('burger-icon');
-    menu.classList.toggle('active');
-    icon.className = menu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
-}
-function checkAuth() {
-    try {
-        const user = JSON.parse(localStorage.getItem('currentUser'));
-        if (!user || !user.username) return;
-        const authBtns = document.getElementById('auth-buttons');
-        const profileIcon = document.getElementById('header-profile-icon');
-        if (authBtns) authBtns.style.display = 'none';
-        const ma = document.getElementById('mobile-auth'); if (ma) ma.style.display = 'none';
-        if (profileIcon) { profileIcon.style.display = 'flex'; profileIcon.innerText = user.username[0].toUpperCase(); }
-        if (user.isAdmin) {
-            const al = document.getElementById('admin-link'); if (al) al.style.display = 'inline-block';
-            const mal = document.getElementById('mobile-admin-link'); if (mal) mal.classList.add('visible');
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('burger-icon');
+            menu.classList.toggle('active');
+            icon.className = menu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
         }
-    } catch(e) {}
-}
-function checkMsgAuth(e) {
-    try {
-        const user = JSON.parse(localStorage.getItem('currentUser'));
-        if (!user || !user.username) { if (e) e.preventDefault(); alert('Для доступа к сообщениям необходимо авторизоваться.'); window.location.href = 'auth.html'; return false; }
-        return true;
-    } catch(e) { return false; }
-}
-checkAuth();
-AOS.init();
-const playerId = new URLSearchParams(window.location.search).get('id');
-async function loadPlayer() {
-    if (!playerId) {
-        document.getElementById('player-root').innerHTML = '<h1 style="font-family:var(--font-head);">PLAYER_NOT_FOUND</h1>';
-        return;
-    }
-    try {
-        const res = await fetch(`/api/players/${playerId}`);
-        if (!res.ok) throw new Error('Not found');
-        const p = await res.json();
-        document.getElementById('player-root').innerHTML = `
+        function checkAuth() {
+            try {
+                const user = JSON.parse(localStorage.getItem('currentUser'));
+                if (!user || !user.username) return;
+                const authBtns = document.getElementById('auth-buttons');
+                const profileIcon = document.getElementById('header-profile-icon');
+                if (authBtns) authBtns.style.display = 'none';
+                const ma = document.getElementById('mobile-auth'); if (ma) ma.style.display = 'none';
+                if (profileIcon) { profileIcon.style.display = 'flex'; profileIcon.innerText = user.username[0].toUpperCase(); }
+                if (user.isAdmin) {
+                    const al = document.getElementById('admin-link'); if (al) al.style.display = 'inline-block';
+                    const mal = document.getElementById('mobile-admin-link'); if (mal) mal.classList.add('visible');
+                }
+            } catch (e) { }
+        }
+        function checkMsgAuth(e) {
+            try {
+                const user = JSON.parse(localStorage.getItem('currentUser'));
+                if (!user || !user.username) { if (e) e.preventDefault(); alert('Для доступа к сообщениям необходимо авторизоваться.'); window.location.href = 'auth.html'; return false; }
+                return true;
+            } catch (e) { return false; }
+        }
+        checkAuth();
+        AOS.init();
+        const playerId = new URLSearchParams(window.location.search).get('id');
+        async function loadPlayer() {
+            if (!playerId) {
+                document.getElementById('player-root').innerHTML = '<h1 style="font-family:var(--font-head);">PLAYER_NOT_FOUND</h1>';
+                return;
+            }
+            try {
+                const res = await fetch(`/api/players/${playerId}`);
+                if (!res.ok) throw new Error('Not found');
+                const p = await res.json();
+                document.getElementById('player-root').innerHTML = `
             <aside class="profile-sidebar" data-aos="reveal">
                 <div class="profile-avatar">
                     ${p.user_avatar ? `<img src="${p.user_avatar}">` : '<i class="fas fa-user fa-3x" style="color:var(--accent)"></i>'}
@@ -160,33 +185,34 @@ async function loadPlayer() {
                 </div>
             </section>
         `;
-        if (p.user_id) {
-            try {
-                const fRes = await fetch(`/api/friends/status/${p.user_id}`);
-                if (fRes.ok) {
-                    const fData = await fRes.json();
-                    const btn = document.getElementById('friend-btn');
-                    if (btn) {
-                        if (fData.status === 'accepted') { btn.innerHTML = '<i class="fas fa-check"></i> В друзьях'; btn.disabled = true; }
-                        else if (fData.status === 'pending') { btn.innerHTML = '<i class="fas fa-clock"></i> Запрос отправлен'; btn.disabled = true; }
-                    }
+                if (p.user_id) {
+                    try {
+                        const fRes = await fetch(`/api/friends/status/${p.user_id}`);
+                        if (fRes.ok) {
+                            const fData = await fRes.json();
+                            const btn = document.getElementById('friend-btn');
+                            if (btn) {
+                                if (fData.status === 'accepted') { btn.innerHTML = '<i class="fas fa-check"></i> В друзьях'; btn.disabled = true; }
+                                else if (fData.status === 'pending') { btn.innerHTML = '<i class="fas fa-clock"></i> Запрос отправлен'; btn.disabled = true; }
+                            }
+                        }
+                    } catch (e) { }
                 }
-            } catch(e) {}
+            } catch (e) {
+                document.getElementById('player-root').innerHTML = '<h1 style="font-family:var(--font-head);">PLAYER_NOT_FOUND</h1>';
+            }
         }
-    } catch (e) {
-        document.getElementById('player-root').innerHTML = '<h1 style="font-family:var(--font-head);">PLAYER_NOT_FOUND</h1>';
-    }
-}
-async function addFriend(userId) {
-    try {
-        const res = await fetch('/api/friends/add', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ to_user_id: userId }) });
-        const data = await res.json();
-        const btn = document.getElementById('friend-btn');
-        if (data.success) { btn.innerHTML = '<i class="fas fa-clock"></i> Запрос отправлен'; btn.disabled = true; }
-        else { alert(data.message || 'Ошибка'); }
-    } catch(e) { alert('Ошибка соединения'); }
-}
-loadPlayer();
+        async function addFriend(userId) {
+            try {
+                const res = await fetch('/api/friends/add', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ to_user_id: userId }) });
+                const data = await res.json();
+                const btn = document.getElementById('friend-btn');
+                if (data.success) { btn.innerHTML = '<i class="fas fa-clock"></i> Запрос отправлен'; btn.disabled = true; }
+                else { alert(data.message || 'Ошибка'); }
+            } catch (e) { alert('Ошибка соединения'); }
+        }
+        loadPlayer();
     </script>
 </body>
+
 </html>
